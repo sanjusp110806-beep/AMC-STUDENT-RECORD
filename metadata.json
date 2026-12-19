@@ -1,0 +1,6 @@
+{
+  "name": "AMC Engineering College Portal",
+  "description": "Advanced Student Academic Portal & Faculty Management ERP for AMC Engineering College featuring dynamic analytics, marks, attendance, assignments, and semester reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
